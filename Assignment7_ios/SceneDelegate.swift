@@ -1,10 +1,3 @@
-//
-//  SceneDelegate.swift
-//  Assignment7_ios
-//
-//  Created by Azamat Umbetov on 14.11.2025.
-//
-
 import UIKit
 
 class SceneDelegate: UIResponder, UIWindowSceneDelegate {

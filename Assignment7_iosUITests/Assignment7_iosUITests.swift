@@ -1,9 +1,3 @@
-//
-//  Assignment7_iosUITests.swift
-//  Assignment7_iosUITests
-//
-//  Created by Azamat Umbetov on 14.11.2025.
-//
 
 import XCTest
 

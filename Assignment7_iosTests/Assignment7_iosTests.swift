@@ -1,9 +1,3 @@
-//
-//  Assignment7_iosTests.swift
-//  Assignment7_iosTests
-//
-//  Created by Azamat Umbetov on 14.11.2025.
-//
 
 import Testing
 @testable import Assignment7_ios
